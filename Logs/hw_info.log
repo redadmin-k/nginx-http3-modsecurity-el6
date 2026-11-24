@@ -29,8 +29,8 @@ Flags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cm
 
 Memory:
               total        used        free      shared  buff/cache   available
-Mem:          3.6Gi       646Mi       319Mi        49Mi       2.6Gi       2.6Gi
-Swap:         4.0Gi        63Mi       3.9Gi
+Mem:          3.6Gi       628Mi       947Mi        40Mi       2.0Gi       2.7Gi
+Swap:         4.0Gi          0B       4.0Gi
 
 
 Storage (chroot, cache_topdir):
