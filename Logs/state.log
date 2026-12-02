@@ -1,22 +1,22 @@
-2026-11-24 18:36:31,659 - Mock Version: 6.9
-2026-11-24 18:36:31,663 - Start(bootstrap): chroot init
-2026-11-24 18:36:31,672 - Start(bootstrap): cleaning package manager metadata
-2026-11-24 18:36:31,674 - Finish(bootstrap): cleaning package manager metadata
-2026-11-24 18:36:34,062 - Finish(bootstrap): chroot init
-2026-11-24 18:36:34,063 - Start: chroot init
-2026-11-24 18:36:34,069 - Start: unpacking root cache
-2026-11-24 18:36:41,982 - Finish: unpacking root cache
-2026-11-24 18:36:41,984 - Start: cleaning package manager metadata
-2026-11-24 18:36:47,410 - Finish: cleaning package manager metadata
-2026-11-24 18:36:59,322 - Start: yum update
-2026-11-24 18:37:44,516 - Finish: yum update
-2026-11-24 18:40:04,201 - Finish: chroot init
-2026-11-24 18:40:04,202 - Start: build phase for nginx-1.30.8-1.el8.src.rpm
-2026-11-24 18:40:04,203 - Start: build setup for nginx-1.30.8-1.el8.src.rpm
-2026-11-24 18:44:36,385 - Finish: build setup for nginx-1.30.8-1.el8.src.rpm
-2026-11-24 18:44:36,386 - Start: rpmbuild nginx-1.30.8-1.el8.src.rpm
-2026-11-24 18:44:36,389 - Start: Outputting list of installed packages
-2026-11-24 18:44:36,633 - Finish: Outputting list of installed packages
-2026-11-24 18:53:38,891 - Finish: rpmbuild nginx-1.30.8-1.el8.src.rpm
-2026-11-24 18:53:39,531 - Finish: build phase for nginx-1.30.8-1.el8.src.rpm
-2026-11-24 18:53:39,766 - Finish: run
+2026-12-02 14:12:21,170 - Mock Version: 6.9
+2026-12-02 14:12:21,172 - Start(bootstrap): chroot init
+2026-12-02 14:12:21,179 - Start(bootstrap): cleaning package manager metadata
+2026-12-02 14:12:21,179 - Finish(bootstrap): cleaning package manager metadata
+2026-12-02 14:12:21,742 - Finish(bootstrap): chroot init
+2026-12-02 14:12:21,743 - Start: chroot init
+2026-12-02 14:12:21,747 - Start: unpacking root cache
+2026-12-02 14:12:23,783 - Finish: unpacking root cache
+2026-12-02 14:12:23,787 - Start: cleaning package manager metadata
+2026-12-02 14:12:23,791 - Finish: cleaning package manager metadata
+2026-12-02 14:12:24,227 - Start: yum update
+2026-12-02 14:12:26,396 - Finish: yum update
+2026-12-02 14:12:26,693 - Finish: chroot init
+2026-12-02 14:12:26,693 - Start: build phase for nginx-1.30.8-2.el8.src.rpm
+2026-12-02 14:12:26,694 - Start: build setup for nginx-1.30.8-2.el8.src.rpm
+2026-12-02 14:13:10,841 - Finish: build setup for nginx-1.30.8-2.el8.src.rpm
+2026-12-02 14:13:10,843 - Start: rpmbuild nginx-1.30.8-2.el8.src.rpm
+2026-12-02 14:13:10,846 - Start: Outputting list of installed packages
+2026-12-02 14:13:11,074 - Finish: Outputting list of installed packages
+2026-12-02 14:18:51,986 - Finish: rpmbuild nginx-1.30.8-2.el8.src.rpm
+2026-12-02 14:18:52,496 - Finish: build phase for nginx-1.30.8-2.el8.src.rpm
+2026-12-02 14:18:52,549 - Finish: run
